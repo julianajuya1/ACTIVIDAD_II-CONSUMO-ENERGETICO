@@ -1,0 +1,2 @@
+# Preservar los bytes y la huella SHA-256 de los conjuntos de datos.
+*.csv -text

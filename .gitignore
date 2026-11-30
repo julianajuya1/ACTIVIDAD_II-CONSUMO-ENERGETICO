@@ -1,0 +1,8 @@
+# Documentos de entrega y copias locales
+*.[pP][dD][fF]
+/output/
+
+# Archivos temporales de Python y Jupyter
+/.taller_build/
+.ipynb_checkpoints/
+__pycache__/
